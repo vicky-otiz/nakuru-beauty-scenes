@@ -30,7 +30,10 @@ body {
   letter-spacing: 1px;
 }
 
-.navbar span,
+.navbar span {
+  color: #ffffff;
+}
+
 .gold-text {
   color: #d8ae52;
 }
