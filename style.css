@@ -1,0 +1,176 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080b14;
+  color: #ffffff;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  background: #0c1222;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.navbar h2 {
+  font-size: 21px;
+  letter-spacing: 1px;
+}
+
+.navbar span,
+.gold-text {
+  color: #d8ae52;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.navbar a:hover {
+  color: #d8ae52;
+}
+
+.hero {
+  padding: 110px 8%;
+  min-height: 520px;
+  background: linear-gradient(110deg, #080b14, #17243d);
+}
+
+.eyebrow {
+  color: #d8ae52;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 22px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  max-width: 750px;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #c2c6d0;
+  max-width: 550px;
+  line-height: 1.8;
+}
+
+.gold-button {
+  display: inline-block;
+  background: #d8ae52;
+  color: #080b14;
+  padding: 15px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+.gold-button:hover {
+  background: #f0cc78;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.section-title p {
+  color: #b9bdc8;
+  line-height: 1.7;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.event-card {
+  background: #111a2c;
+  padding: 30px;
+  border: 1px solid #29344a;
+  border-radius: 12px;
+}
+
+.event-card h3 {
+  margin-bottom: 12px;
+}
+
+.event-card p {
+  color: #b9bdc8;
+  line-height: 1.7;
+}
+
+.organizers {
+  background: #10192b;
+  text-align: center;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact a {
+  color: #d8ae52;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  background: #0c1222;
+  color: #aab0be;
+  line-height: 2;
+}
+
+footer h3 {
+  color: #d8ae52;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 20px 5%;
+  }
+
+  .navbar a {
+    margin-left: 8px;
+  }
+
+  .hero {
+    padding: 80px 6%;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+
+  .event-grid {
+    grid-template-columns: 1fr;
+  }
+}
