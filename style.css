@@ -177,3 +177,22 @@ footer h3 {
     grid-template-columns: 1fr;
   }
 }
+/* Model profile photos */
+.event-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  display: block;
+}
+
+.event-card {
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  .event-card img {
+    height: 280px;
+  }
+}
