@@ -1,10 +1,5 @@
 
-import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm";
-
-const SUPABASE_URL = "https://rglofywyoobmtrmcqmop.supabase.co";
-const SUPABASE_ANON_KEY = "YOUR_EXISTING_PUBLISHABLE_KEY";
-
-const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+import { supabase } from "./supabase.js";
 
 async function loadEvents() {
   const eventContainer = document.getElementById("live-events");
